@@ -7,4 +7,4 @@ Ich studiere Wirtschaftsinformatik an der TH Augsburg. Mich interessiert, wie ma
 - **Praxis:** Power Automate, Power Apps, SharePoint und Microsoft 365 als Werkstudent in der IT
 - **Gerade am Lernen:** Python, APIs und KI-Agenten
 
-[LinkedIn](https://www.linkedin.com/in/kevin-bretan-640078414)
+[LinkedIn](https://www.linkedin.com/in/kevin-bretan)
